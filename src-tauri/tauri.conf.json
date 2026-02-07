@@ -12,9 +12,23 @@
   "app": {
     "windows": [
       {
-        "title": "src-tauri",
+        "label": "splash",
+        "title": "Loading...",
+        "url": "./screen/splash.html",
         "width": 800,
-        "height": 600
+        "height": 700,
+        "decorations": false,
+        "transparent": false,
+        "resizable": false,
+        "center": true,
+        "alwaysOnTop": true,
+        "visible": false
+      },
+      {
+        "label": "main",
+        "title": "LAN Messenger",
+        "url": "http://localhost:1420",
+        "visible": true
       }
     ],
     "security": {
